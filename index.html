@@ -1,0 +1,446 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Review Buku Belajar dan Pembelajaran</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #edf2f8;
+    color: #26354a;
+    line-height: 1.8;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #102b50, #2466a0);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1050px;
+    margin: 35px auto;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.07);
+}
+
+/* JUDUL */
+h2 {
+    color: #174c80;
+    border-bottom: 3px solid #d9aa42;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* IDENTITAS BUKU */
+.identitas {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.identitas img {
+    width: 230px;
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.detail {
+    flex: 1;
+    min-width: 250px;
+}
+
+.detail p {
+    margin-bottom: 10px;
+}
+
+.penulis {
+    background: #f0f5fc;
+    padding: 15px;
+    border-left: 4px solid #d9aa42;
+    margin-top: 15px;
+}
+
+/* LIST */
+ul, ol {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+/* REVIEW */
+.review p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+/* KESIMPULAN */
+.kesimpulan {
+    background: #e5effb;
+    border-left: 6px solid #2466a0;
+}
+
+/* PENYUSUN */
+.identitas-penyusun {
+    background: #12385f;
+    color: white;
+    text-align: center;
+}
+
+.identitas-penyusun h2 {
+    color: white;
+    border-bottom-color: #d9aa42;
+}
+
+/* TOMBOL */
+.tombol {
+    text-align: center;
+    margin: 30px;
+}
+
+button {
+    background: #174c80;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d9aa42;
+    color: #102b50;
+}
+
+/* FOOTER */
+footer {
+    background: #102b50;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    .identitas {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .identitas img {
+        width: 190px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
+
+/* CETAK */
+@media print {
+    body {
+        background: white;
+    }
+
+    .tombol {
+        display: none;
+    }
+
+    .card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        break-inside: avoid;
+    }
+
+    header, footer, .identitas-penyusun {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>REVIEW BUKU</h1>
+
+    <p>
+        Belajar dan Pembelajaran serta
+        Faktor-Faktor yang Mempengaruhinya
+    </p>
+
+    <p>Edisi Ketiga</p>
+</header>
+
+<div class="container">
+
+    <!-- IDENTITAS BUKU -->
+    <section class="card">
+
+        <h2>1. Identitas Buku</h2>
+
+        <div class="identitas">
+
+            <img src="sampul-buku.webp"
+            alt="Sampul Buku Belajar dan Pembelajaran">
+
+            <div class="detail">
+
+                <p><b>Judul Buku:</b>
+                Belajar dan Pembelajaran serta
+                Faktor-Faktor yang Mempengaruhinya</p>
+
+                <div class="penulis">
+                    <b>Penulis:</b>
+                    <p>1. Prof. Dr. T. G. Ratumanan, M.Pd.</p>
+                </div>
+
+                <p><b>Edisi:</b> Ketiga</p>
+
+                <p><b>Penerbit:</b> Pensil Komunika</p>
+
+                <p><b>ISBN:</b> 978-602-73509-4-6</p>
+
+                <p><b>Editor:</b> Pithen Suryana Ratumanan</p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEW -->
+    <section class="card review">
+
+        <h2>2. Review atau Ulasan Buku</h2>
+
+        <p>
+        Buku Belajar dan Pembelajaran serta Faktor-Faktor
+        yang Mempengaruhinya karya Prof. Dr. T. G. Ratumanan,
+        M.Pd. merupakan
+        buku pendidikan yang memberikan pemahaman tentang
+        hakikat belajar dan pembelajaran.
+        </p>
+
+        <p>
+        Pada Bab 1, penulis menjelaskan bahwa belajar
+        merupakan proses yang menghasilkan perubahan
+        pada diri seseorang melalui pengalaman dan aktivitas.
+        Perubahan tersebut berkaitan dengan pengetahuan,
+        keterampilan, dan perilaku.
+        </p>
+
+        <p>
+        Buku ini juga membahas tujuan belajar, prinsip-prinsip
+        belajar, perhatian, motivasi, kesiapan, aktivitas,
+        tantangan, serta pemberian penguatan dalam proses
+        pembelajaran.
+        </p>
+
+        <p>
+        Salah satu pembahasan yang menarik adalah Kerucut
+        Pengalaman Edgar Dale yang menjelaskan berbagai
+        bentuk pengalaman belajar, mulai dari pengalaman
+        langsung sampai simbol verbal dan visual.
+        </p>
+
+        <p>
+        Secara keseluruhan, buku ini sangat bermanfaat
+        bagi mahasiswa pendidikan, khususnya calon guru,
+        untuk memahami bagaimana peserta didik belajar
+        dan bagaimana pembelajaran seharusnya dilaksanakan.
+        </p>
+
+    </section>
+
+    <!-- ISI BUKU -->
+    <section class="card">
+
+        <h2>3. Pokok Pembahasan Bab 1</h2>
+
+        <ol>
+            <li>Hakikat belajar dan pembelajaran.</li>
+
+            <li>Pengertian belajar dan pembelajaran.</li>
+
+            <li>Tujuan belajar dan tujuan pembelajaran.</li>
+
+            <li>Prinsip-prinsip belajar dan implikasinya
+            dalam pembelajaran.</li>
+
+            <li>Pengalaman langsung dan tidak langsung.</li>
+
+            <li>Kerucut Pengalaman Edgar Dale.</li>
+        </ol>
+
+    </section>
+
+    <!-- KELEBIHAN -->
+    <section class="card">
+
+        <h2>4. Kelebihan Buku</h2>
+
+        <ol>
+            <li>
+            Materi disusun secara sistematis sehingga
+            mudah diikuti oleh pembaca.
+            </li>
+
+            <li>
+            Menggunakan pendapat para ahli sebagai
+            landasan teori.
+            </li>
+
+            <li>
+            Membahas prinsip belajar secara luas,
+            seperti perhatian, motivasi, dan kesiapan.
+            </li>
+
+            <li>
+            Dilengkapi gambar dan diagram yang
+            membantu pemahaman pembaca.
+            </li>
+
+            <li>
+            Menghubungkan teori belajar dengan
+            praktik pembelajaran.
+            </li>
+
+            <li>
+            Cocok dijadikan referensi bagi mahasiswa
+            pendidikan dan calon guru.
+            </li>
+        </ol>
+
+    </section>
+
+    <!-- KEKURANGAN -->
+    <section class="card">
+
+        <h2>5. Kekurangan Buku</h2>
+
+        <ol>
+            <li>
+            Terdapat cukup banyak istilah bahasa Inggris
+            yang membutuhkan penjelasan tambahan.
+            </li>
+
+            <li>
+            Pembahasan teori cukup padat sehingga
+            membutuhkan konsentrasi dalam membaca.
+            </li>
+
+            <li>
+            Contoh penerapan pembelajaran di kelas
+            masih perlu diperbanyak.
+            </li>
+
+            <li>
+            Diagram Kerucut Pengalaman Edgar Dale
+            akan lebih mudah dipahami jika disertai
+            contoh nyata pada setiap tingkatannya.
+            </li>
+
+            <li>
+            Pembaca perlu menghubungkan teori
+            dengan praktik pembelajaran agar
+            memperoleh pemahaman yang lebih mendalam.
+            </li>
+        </ol>
+
+    </section>
+
+    <!-- KESIMPULAN -->
+    <section class="card kesimpulan">
+
+        <h2>6. Kesimpulan</h2>
+
+        <p>
+        Menurut saya, buku Belajar dan Pembelajaran serta
+        Faktor-Faktor yang Mempengaruhinya merupakan buku
+        yang sangat bermanfaat bagi mahasiswa, khususnya
+        mahasiswa Pendidikan Matematika.
+        </p>
+
+        <p>
+        Buku ini memberikan pengetahuan dasar mengenai
+        proses belajar, tujuan pembelajaran, prinsip-prinsip
+        belajar, dan pengalaman belajar peserta didik.
+        </p>
+
+        <p>
+        Meskipun terdapat beberapa istilah asing dan
+        pembahasan teori yang cukup padat, buku ini tetap
+        layak dijadikan referensi dalam mempelajari ilmu
+        pendidikan dan mempersiapkan diri menjadi seorang
+        guru yang profesional.
+        </p>
+
+    </section>
+
+    <!-- PENYUSUN -->
+    <section class="card identitas-penyusun">
+
+        <h2>7. Identitas Penyusun Review</h2>
+
+        <p><b>Nama:</b> LENI PORUMAU</p>
+
+        <p><b>NIM:</b> 202489012</p>
+
+        <p><b>Program Studi:</b> Pendidikan Matematika</p>
+
+    </section>
+
+    <div class="tombol">
+        <button onclick="window.print()">
+            Cetak Review Buku
+        </button>
+    </div>
+
+</div>
+
+<footer>
+    <p>Review Buku Pendidikan</p>
+    <p>Belajar dan Pembelajaran | 2026</p>
+</footer>
+
+</body>
+</html>
